@@ -1,0 +1,78 @@
+<mxfile>
+  <diagram id="overview" name="Overview">
+    <mxGraphModel>
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="eyebrow" value="OPENCHAMBER EXTENSION" style="text;align=left;spacingLeft=0;fontSize=12;fontStyle=1;fontColor=#1D4ED8;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="320" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="title" value="Draw.io in OpenChamber" style="text;align=left;spacingLeft=0;fontSize=36;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="0" y="29" width="700" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="subtitle" value="Open a diagram right from the Files view." style="text;align=left;spacingLeft=0;fontSize=18;fontColor=#475569;" vertex="1" parent="1">
+          <mxGeometry x="0" y="84" width="700" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="file" value="Draw.io file" style="rounded=1;arcSize=16;fillColor=#EFF6FF;strokeColor=#BFDBFE;align=left;verticalAlign=top;spacingLeft=16;spacingTop=15;fontSize=20;fontStyle=1;fontColor=#1E3A8A;" vertex="1" parent="1">
+          <mxGeometry x="0" y="150" width="200" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="file-note" value="example.drawio" style="text;align=left;spacingLeft=0;fontSize=15;fontColor=#1E40AF;" vertex="1" parent="1">
+          <mxGeometry x="18" y="202" width="165" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="parse" value="Parse locally" style="rounded=1;arcSize=16;fillColor=#F5F3FF;strokeColor=#DDD6FE;align=left;verticalAlign=top;spacingLeft=16;spacingTop=15;fontSize=20;fontStyle=1;fontColor=#4C1D95;" vertex="1" parent="1">
+          <mxGeometry x="250" y="150" width="200" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="parse-note" value="Validate the document" style="text;align=left;spacingLeft=0;fontSize=15;fontColor=#5B21B6;" vertex="1" parent="1">
+          <mxGeometry x="268" y="202" width="165" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="view" value="View in Files" style="rounded=1;arcSize=16;fillColor=#ECFDF5;strokeColor=#A7F3D0;align=left;verticalAlign=top;spacingLeft=16;spacingTop=15;fontSize=20;fontStyle=1;fontColor=#064E3B;" vertex="1" parent="1">
+          <mxGeometry x="500" y="150" width="200" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="view-note" value="Switch pages and zoom" style="text;align=left;spacingLeft=0;fontSize=15;fontColor=#065F46;" vertex="1" parent="1">
+          <mxGeometry x="518" y="202" width="165" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="file-to-parse" style="strokeColor=#64748B;strokeWidth=2;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="file" target="parse">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="parse-to-view" style="strokeColor=#64748B;strokeWidth=2;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="parse" target="view">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="footer" value="Bundled viewer · Read-only · No external resources" style="text;align=left;spacingLeft=0;fontSize=15;fontColor=#475569;" vertex="1" parent="1">
+          <mxGeometry x="0" y="286" width="700" height="26" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="viewer-controls" name="Viewer controls">
+    <mxGraphModel background="#F1F5F9">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Viewer controls" style="text;align=left;spacingLeft=0;fontSize=32;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="560" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="subtitle" value="Use this page to try the file viewer." style="text;align=left;spacingLeft=0;fontSize=17;fontColor=#475569;" vertex="1" parent="1">
+          <mxGeometry x="0" y="52" width="560" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="pages" value="1   Switch pages" style="rounded=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;spacingLeft=16;fontSize=18;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="0" y="104" width="560" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="pages-note" value="Choose Overview in the page menu." style="text;align=left;spacingLeft=0;fontSize=16;fontColor=#475569;" vertex="1" parent="1">
+          <mxGeometry x="208" y="119" width="336" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="zoom" value="2   Zoom and pan" style="rounded=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;spacingLeft=16;fontSize=18;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="0" y="176" width="560" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="zoom-note" value="Use + or −, then drag the diagram." style="text;align=left;spacingLeft=0;fontSize=16;fontColor=#475569;" vertex="1" parent="1">
+          <mxGeometry x="208" y="191" width="336" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="fit" value="3   Fit to view" style="rounded=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#CBD5E1;align=left;spacingLeft=16;fontSize=18;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="0" y="248" width="560" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="fit-note" value="Select Fit to see the whole page again." style="text;align=left;spacingLeft=0;fontSize=16;fontColor=#475569;" vertex="1" parent="1">
+          <mxGeometry x="208" y="263" width="336" height="30" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -6,6 +6,8 @@ A local, read-only file viewer for OpenChamber 2.7.0 or later. Opens `*.drawio`
 files directly in Files without claiming unrelated XML files. This is an unofficial
 extension, not an official draw.io product.
 
+![Example diagram open in the OpenChamber Files view](assets/drawio-viewer.png)
+
 ## Install
 
 Install the extension in **Settings → Extensions** using its Git repository URL:
