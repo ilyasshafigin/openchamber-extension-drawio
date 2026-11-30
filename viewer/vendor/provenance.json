@@ -1,0 +1,34 @@
+{
+  "version": "32.6.10",
+  "commit": "c72c9a98b7a6ce392556ed04c05e0ff19f43f5c3",
+  "sources": [
+    [
+      "drawio.tar.gz",
+      "https://github.com/jgraph/drawio/archive/refs/tags/v32.6.10.tar.gz",
+      "b83e3d92c44bc18c3829a9b3005c89221acaadc824f2901246f2a071856468a0"
+    ],
+    [
+      "ant.jar",
+      "https://repo.maven.apache.org/maven2/org/apache/ant/ant/1.10.15/ant-1.10.15.jar",
+      "763acda4a69588c9ea8817a952851ff0c2fc4bffa1d081c2565dc407f29d5794"
+    ],
+    [
+      "ant-launcher.jar",
+      "https://repo.maven.apache.org/maven2/org/apache/ant/ant-launcher/1.10.15/ant-launcher-1.10.15.jar",
+      "5c8551990307a032336d98ddaed549a39a689f07d4d4c6b950601bf22b3d6a1b"
+    ]
+  ],
+  "target": "app",
+  "compilerSha256": "85ad32fefa2a9d8a59ed598091f67faff230eca015fb610b39f582a458ce75de",
+  "buildXmlSha256": "9960692c192d21e353b9eba68f9fdb951843d5f86d9cfcde3a058b6cb926eb12",
+  "transforms": [
+    "service-worker init replaced with mxStencilRegistry.allowEval=false",
+    "Editor.initMath() initialization removed"
+  ],
+  "assets": {
+    "viewer-static.min.js": "27fae8bdf16fecdba423f6bcd7ac49fba5848eb6f407c019a0d1265f1d824b9b",
+    "LICENSE.drawio": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+    "LICENSE.shapes": "55f8931a59e1f6e3ffff6c950c44339981c4806925ac0d97517a71164b0ca2ea",
+    "LICENSE.stencils": "f4098ff053b5954abbf69b15811ef06cd277847ca49934beda355c3d841ebdac"
+  }
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "file": "THIRD_PARTY_NOTICES.md",
+    "sha256": "6ee44a9a8dc8dc5ce2193736ee65cbeefc1cd229a654e3245887d0319a6dc5b9",
+    "bytes": 2468
+  },
+  {
+    "file": "babel-helpers-LICENSE.txt",
+    "sha256": "4be9d87b56a306293223b490c0d0b245e9e94f39884147bf051a6c7b825aeb30",
+    "bytes": 1189
+  },
+  {
+    "file": "dompurify-3.4.17-LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "bytes": 11358
+  },
+  {
+    "file": "dompurify-3.4.17-LICENSE-MPL-2.0.txt",
+    "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85",
+    "bytes": 16726
+  },
+  {
+    "file": "fflate-LICENSE.txt",
+    "sha256": "805f6cb28bb8b6d3a0badd83c93bccd9671fa01a3b4b92b7042b0743325ac243",
+    "bytes": 1069
+  },
+  {
+    "file": "openchamber-sdk-LICENSE.txt",
+    "sha256": "1f6e869a3feff6b4eb07907afc89176562b1f4324389f163d9fd94f09864b44e",
+    "bytes": 1074
+  },
+  {
+    "file": "pako-2.2.0-LICENSE",
+    "sha256": "a04665b3b2de56c66730c1f720f528175739e4104f79073614aa611da1e85539",
+    "bytes": 1104
+  },
+  {
+    "file": "provenance.json",
+    "sha256": "612d88f3e8eceb3d78126ceb7adf1a46796ce7e64cad3982180358b1c250e25a",
+    "bytes": 4780
+  },
+  {
+    "file": "roughjs-4.6.6-LICENSE",
+    "sha256": "dca9a392272606ac748ac0976a2a1133f14eef841c27beaa51a844d53c56a09d",
+    "bytes": 1068
+  },
+  {
+    "file": "spin-js-2.0.0-LICENSE.txt",
+    "sha256": "5793f85563bd2b74d7d8c1fb41bdfd0967c58e1b56f5d7b0d30fb23ca06cde3c",
+    "bytes": 1097
+  },
+  {
+    "file": "xmldom-LICENSE.txt",
+    "sha256": "4da724fc305d81606b245b324d4d2586916b9d248b23d82183df753ace0fdf71",
+    "bytes": 1298
+  },
+  {
+    "file": "zlib-LICENSE.txt",
+    "sha256": "845efc77857d485d91fb3e0b884aaa929368c717ae8186b66fe1ed2495753243",
+    "bytes": 1002
+  },
+  {
+    "file": "zod-LICENSE.txt",
+    "sha256": "3f1189b28e3866e0d979968d466b78f813f76827cfdca1fbb124cc0a5c8841f8",
+    "bytes": 1072
+  }
+]

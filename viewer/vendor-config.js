@@ -1,0 +1,21 @@
+// Configure settings before loading the official bundle.
+window.urlParams = { stealth: '1', math: '0', lightbox: '0', nav: '0' };
+window.DRAWIO_BASE_URL = './vendor';
+window.PROXY_URL = './vendor/disabled';
+window.STYLE_PATH = './vendor/styles';
+window.SHAPES_PATH = './vendor/shapes';
+window.STENCIL_PATH = './vendor/stencils';
+window.DRAW_MATH_URL = './vendor/disabled';
+window.GRAPH_IMAGE_PATH = './vendor/img';
+window.mxImageBasePath = './vendor/mxgraph/images';
+window.mxBasePath = './vendor/mxgraph';
+window.mxLoadResources = false;
+window.mxLoadStylesheets = false;
+window.mxLanguage = 'none';
+window.onDrawioViewerLoad = () => {};
+window.EXPORT_URL = './vendor/disabled';
+window.fetch = () => Promise.reject(new Error('Network access is disabled in the viewer.'));
+window.XMLHttpRequest = class { open() { throw new Error('Network access is disabled in the viewer.'); } };
+window.WebSocket = class { constructor() { throw new Error('Network access is disabled in the viewer.'); } };
+window.open = () => null;
+document.addEventListener('click', (event) => { if (event.target.closest?.('a')) event.preventDefault(); }, true);

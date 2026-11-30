@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Development output
+logs/
+*.log
+*.tmp
+*.tgz
+coverage/
+*.lcov
+*.tsbuildinfo
+
+# Local environment and system files
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+.DS_Store

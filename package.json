@@ -1,0 +1,39 @@
+{
+  "name": "drawio",
+  "version": "0.2.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ilyasshafigin/openchamber-extension-drawio.git"
+  },
+  "scripts": {
+    "build": "bun run scripts/notices.ts && bunx openchamber-guest-bundle src/main.ts viewer/main.js && bunx openchamber-guest-bundle src/parse-worker.ts viewer/parse-worker.js && bunx openchamber-guest-bundle src/engine.ts viewer/engine.js",
+    "vendor": "bun run scripts/vendor.ts && bun run scripts/notices.ts",
+    "test": "bun test tests",
+    "typecheck": "tsc --noEmit",
+    "check": "bunx openchamber-guest-check"
+  },
+  "type": "module",
+  "private": true,
+  "openchamber": {
+    "id": "drawio",
+    "name": "Draw.io",
+    "icon": "file",
+    "apiVersion": 1,
+    "engines": { "openchamber": ">=2.7.0" },
+    "contributes": {
+      "fileEditors": [{ "id": "drawio", "title": "Draw.io", "match": ["*.drawio"], "entry": "viewer/index.html", "content": "text" }]
+    }
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@openchamber/sdk": "2.7.0",
+    "@xmldom/xmldom": "0.8.11",
+    "fflate": "0.8.2"
+  }
+}

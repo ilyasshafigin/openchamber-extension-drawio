@@ -1,0 +1,107 @@
+{
+  "drawio": {
+    "repo": "https://github.com/jgraph/drawio",
+    "tag": "v32.6.10",
+    "commit": "c72c9a98b7a6ce392556ed04c05e0ff19f43f5c3"
+  },
+  "notices": [
+    {
+      "component": "draw.io / mxGraph-derived viewer core",
+      "license": "Apache-2.0",
+      "notice_file": "../LICENSE.drawio",
+      "source_url": "https://raw.githubusercontent.com/jgraph/drawio/v32.6.10/LICENSE",
+      "notice_sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+    },
+    {
+      "component": "built-in shape/icon libraries",
+      "license": "draw.io special asset terms; third-party originals per upstream README",
+      "notice_file": "../LICENSE.shapes",
+      "source_url": "https://raw.githubusercontent.com/jgraph/drawio/v32.6.10/src/main/webapp/shapes/LICENSE",
+      "notice_sha256": "55f8931a59e1f6e3ffff6c950c44339981c4806925ac0d97517a71164b0ca2ea"
+    },
+    {
+      "component": "built-in stencil libraries",
+      "license": "draw.io special asset terms; third-party originals per upstream README",
+      "notice_file": "../LICENSE.stencils",
+      "source_url": "https://raw.githubusercontent.com/jgraph/drawio/v32.6.10/src/main/webapp/stencils/LICENSE",
+      "notice_sha256": "f4098ff053b5954abbf69b15811ef06cd277847ca49934beda355c3d841ebdac"
+    },
+    {
+      "component": "Rough.js 4.6.6 vendored as rough.min.js",
+      "license": "MIT",
+      "notice_file": "roughjs-4.6.6-LICENSE",
+      "source_url": "https://registry.npmjs.org/roughjs/-/roughjs-4.6.6.tgz (package/LICENSE)",
+      "notice_sha256": "dca9a392272606ac748ac0976a2a1133f14eef841c27beaa51a844d53c56a09d"
+    },
+    {
+      "component": "spin.js 2.0.0 vendored as spin.min.js",
+      "license": "MIT",
+      "notice_file": "spin-js-2.0.0-LICENSE.txt",
+      "source_url": "https://registry.npmjs.org/spin.js/-/spin.js-2.0.0.tgz (package/LICENSE.txt)",
+      "notice_sha256": "5793f85563bd2b74d7d8c1fb41bdfd0967c58e1b56f5d7b0d30fb23ca06cde3c"
+    },
+    {
+      "component": "DOMPurify 3.4.17 vendored as purify.min.js",
+      "license": "Apache-2.0 OR MPL-2.0",
+      "notice_file": "dompurify-3.4.17-LICENSE",
+      "source_url": "https://registry.npmjs.org/dompurify/-/dompurify-3.4.17.tgz (package/LICENSE)",
+      "notice_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "component": "DOMPurify 3.4.17 alternative license text",
+      "license": "MPL-2.0",
+      "notice_file": "dompurify-3.4.17-LICENSE-MPL-2.0.txt",
+      "source_url": "https://raw.githubusercontent.com/cure53/DOMPurify/3.4.17/LICENSE-MPL",
+      "notice_sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+    },
+    {
+      "component": "pako 2.2.0 vendored as pako.min.js",
+      "license": "MIT AND Zlib",
+      "notice_file": "pako-2.2.0-LICENSE",
+      "source_url": "https://registry.npmjs.org/pako/-/pako-2.2.0.tgz (package/LICENSE)",
+      "notice_sha256": "a04665b3b2de56c66730c1f720f528175739e4104f79073614aa611da1e85539"
+    },
+    {
+      "component": "zlib portions of pako 2.2.0",
+      "license": "zlib license",
+      "notice_file": "zlib-LICENSE.txt",
+      "source_url": "https://raw.githubusercontent.com/madler/zlib/v1.3.1/LICENSE",
+      "notice_sha256": "845efc77857d485d91fb3e0b884aaa929368c717ae8186b66fe1ed2495753243"
+    },
+    {
+      "component": "@openchamber/sdk 2.7.0",
+      "license": "MIT",
+      "notice_file": "openchamber-sdk-LICENSE.txt",
+      "source_url": "https://registry.npmjs.org/@openchamber/sdk/-/sdk-2.7.0.tgz",
+      "notice_sha256": "1f6e869a3feff6b4eb07907afc89176562b1f4324389f163d9fd94f09864b44e"
+    },
+    {
+      "component": "@xmldom/xmldom 0.8.11",
+      "license": "MIT",
+      "notice_file": "xmldom-LICENSE.txt",
+      "source_url": "https://registry.npmjs.org/@xmldom/xmldom/-/xmldom-0.8.11.tgz",
+      "notice_sha256": "4da724fc305d81606b245b324d4d2586916b9d248b23d82183df753ace0fdf71"
+    },
+    {
+      "component": "fflate 0.8.2",
+      "license": "MIT",
+      "notice_file": "fflate-LICENSE.txt",
+      "source_url": "https://registry.npmjs.org/fflate/-/fflate-0.8.2.tgz",
+      "notice_sha256": "805f6cb28bb8b6d3a0badd83c93bccd9671fa01a3b4b92b7042b0743325ac243"
+    },
+    {
+      "component": "zod 4.6.7",
+      "license": "MIT",
+      "notice_file": "zod-LICENSE.txt",
+      "source_url": "https://registry.npmjs.org/zod/-/zod-4.6.7.tgz",
+      "notice_sha256": "3f1189b28e3866e0d979968d466b78f813f76827cfdca1fbb124cc0a5c8841f8"
+    },
+    {
+      "component": "Babel helpers",
+      "license": "MIT",
+      "notice_file": "babel-helpers-LICENSE.txt",
+      "source_url": "https://raw.githubusercontent.com/babel/babel/main/packages/babel-helpers/LICENSE",
+      "notice_sha256": "4be9d87b56a306293223b490c0d0b245e9e94f39884147bf051a6c7b825aeb30"
+    }
+  ]
+}
